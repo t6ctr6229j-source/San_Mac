@@ -13,6 +13,7 @@
   <link rel="icon" type="image/png" href="assets/mackert-mark.png">
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
+  <script src="scroll-scenes.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -63,6 +64,7 @@
   <main id="inhalt" tabindex="-1">
     <section class="hero" aria-labelledby="headline">
       <div class="hero-art" aria-hidden="true">
+        <span class="hero-light"></span>
         <span class="hero-band"></span>
         <span class="hero-traces"></span>
       </div>
@@ -95,33 +97,44 @@
       </div>
     </section>
 
-    <section id="leistungen" class="section wrap">
-      <div class="section-head reveal">
-        <div>
-          <p class="eyebrow"><span></span>Leistungen</p>
-          <h2>Vom Lizenzbestand<br> <em>zum besseren Vertrag.</em></h2>
-        </div>
-        <p>Ob Cloud-Wechsel oder Vertragsverlängerung: Sie können bei der Lizenzanalyse, der Angebotsprüfung oder direkt bei der Verhandlung einsteigen.</p>
+    <section id="leistungen" class="service-story" aria-labelledby="leistungen-title">
+      <div class="story-art" aria-hidden="true">
+        <canvas width="1" height="1"></canvas>
       </div>
-      <div class="service-grid">
-        <article class="service reveal">
-          <span class="service-glyph glyph-assess" aria-hidden="true"></span>
-          <h3>License Assessment</h3>
-          <p>Sie sehen, welche Lizenzen Sie haben, wie Sie sie nutzen und wo Kosten oder Risiken entstehen.</p>
-          <ul><li>Lizenzbilanz und tatsächliche Nutzung</li><li>Wartung, Verträge und Digital Access</li><li>Management Summary mit Empfehlungen</li></ul>
-        </article>
-        <article class="service reveal">
-          <span class="service-glyph glyph-strategy" aria-hidden="true"></span>
-          <h3>Commercial Strategy</h3>
-          <p>Sie vergleichen die Gesamtkosten und Spielräume der Vertragsmodelle für Ihre SAP-Landschaft.</p>
-          <ul><li>Zielkonfiguration und Stückliste (BoM)</li><li>RISE with SAP, SAP S/4HANA und Vertragskonvertierung</li><li>Preisbenchmarks und Verhandlungsstrategie</li></ul>
-        </article>
-        <article class="service reveal">
-          <span class="service-glyph glyph-contract" aria-hidden="true"></span>
-          <h3>Contract Excellence</h3>
-          <p>Sie gehen mit klaren Forderungen und konkreten Alternativen in die Gespräche mit SAP.</p>
-          <ul><li>Angebots- und Vertragsprüfung</li><li>Verhandlung von Preisen und Flexibilität</li><li>Begleitung bis zur Unterschrift und danach</li></ul>
-        </article>
+      <div class="section wrap story-content">
+        <div class="section-head story-intro reveal">
+          <div>
+            <p class="eyebrow"><span></span>Leistungen</p>
+            <h2 id="leistungen-title">Vom Lizenzbestand<br> <em>zum besseren Vertrag.</em></h2>
+          </div>
+          <p>Ob Cloud-Wechsel oder Vertragsverlängerung: Sie können bei der Lizenzanalyse, der Angebotsprüfung oder direkt bei der Verhandlung einsteigen.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service" id="lizenzanalyse">
+            <div class="service-copy">
+              <span class="service-glyph glyph-assess" aria-hidden="true"></span>
+              <h3>License Assessment</h3>
+              <p>Sie sehen, welche Lizenzen Sie haben, wie Sie sie nutzen und wo Kosten oder Risiken entstehen.</p>
+              <ul><li>Lizenzbilanz und tatsächliche Nutzung</li><li>Wartung, Verträge und Digital Access</li><li>Management Summary mit Empfehlungen</li></ul>
+            </div>
+          </article>
+          <article class="service" id="lizenzstrategie">
+            <div class="service-copy">
+              <span class="service-glyph glyph-strategy" aria-hidden="true"></span>
+              <h3>Commercial Strategy</h3>
+              <p>Sie vergleichen die Gesamtkosten und Spielräume der Vertragsmodelle für Ihre SAP-Landschaft.</p>
+              <ul><li>Zielkonfiguration und Stückliste (BoM)</li><li>RISE with SAP, SAP S/4HANA und Vertragskonvertierung</li><li>Preisbenchmarks und Verhandlungsstrategie</li></ul>
+            </div>
+          </article>
+          <article class="service" id="vertragsverhandlung">
+            <div class="service-copy">
+              <span class="service-glyph glyph-contract" aria-hidden="true"></span>
+              <h3>Contract Excellence</h3>
+              <p>Sie gehen mit klaren Forderungen und konkreten Alternativen in die Gespräche mit SAP.</p>
+              <ul><li>Angebots- und Vertragsprüfung</li><li>Verhandlung von Preisen und Flexibilität</li><li>Begleitung bis zur Unterschrift und danach</li></ul>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 

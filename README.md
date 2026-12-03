@@ -8,7 +8,7 @@ Statische, eigenständig hostbare Landingpage für SAP-Lizenzberatung und Commer
 python3 -m http.server 8000
 ```
 
-Danach http://localhost:8000 öffnen. Die Inhalte und Kontaktwege funktionieren auch ohne JavaScript. Der SAP-Check zeigt dann alle drei Prüflisten.
+Danach http://localhost:8000 öffnen. Der Leistungsbereich zeigt beim Scrollen drei lokal gerenderte Hintergrundszenen. Ohne JavaScript oder bei aktivierter Einstellung für reduzierte Bewegung erscheinen die Leistungen als kompakte Übersicht. Der SAP-Check zeigt ohne JavaScript alle drei Prüflisten.
 
 ## Vor der Freischaltung auf der Unternehmensdomain
 

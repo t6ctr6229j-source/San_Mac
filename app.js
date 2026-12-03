@@ -117,7 +117,7 @@ if (progress) {
     const proportion = remaining > 0 ? Math.min(1, Math.max(0, window.scrollY / remaining)) : 0;
     progress.style.setProperty('--scroll', proportion);
     if (hero) {
-      const shift = reducedMotion.matches ? 0 : Math.min(1, Math.max(0, window.scrollY / hero.offsetHeight));
+      const shift = reducedMotion.matches ? 0 : Math.min(1, Math.max(0, window.scrollY / (hero.offsetHeight * .64)));
       hero.style.setProperty('--hero-scroll', shift);
     }
   }
